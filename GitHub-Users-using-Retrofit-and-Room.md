@@ -1,0 +1,1 @@
+![](https://www.nexmobility.com/articles/images/mvvm-architecture-pattern.png)
